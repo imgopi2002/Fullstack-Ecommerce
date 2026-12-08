@@ -1,0 +1,20 @@
+# Composer packages (reinstall with: composer install)
+/vendor
+/node_modules
+
+# Symlink created by: php artisan storage:link
+/public/storage
+/public/hot
+
+# Environment / secrets (copy .env.example to .env)
+.env
+.env.backup
+.env.production
+auth.json
+/storage/*.key
+
+# Tooling caches
+.phpunit.result.cache
+/.phpunit.cache
+npm-debug.log
+yarn-error.log

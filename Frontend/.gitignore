@@ -1,0 +1,13 @@
+# npm packages (reinstall with: npm install)
+node_modules
+
+# Production build output (recreate with: npm run build)
+dist
+
+# Environment (copy .env.example to .env)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log

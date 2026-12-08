@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Brand pink/coral — matches the homepage hero. */
+  --color-brand-50: #fff5f5;
+  --color-brand-100: #fde3e4;
+  --color-brand-200: #fbc9cb;
+  --color-brand-300: #f7a3a6;
+  --color-brand-400: #f3878b;
+  --color-brand-500: #f06e73;
+  --color-brand-600: #e2555b;
+  --color-brand-700: #c63f46;
+  --color-brand-800: #a3333a;
+  --color-brand-900: #862e34;
+
+  /* Neutrals re-tuned to the theme: soft pink-tinted lights, deep navy darks.
+     Overriding the zinc scale restyles every page consistently. */
+  --color-zinc-50: #fdf8f8;
+  --color-zinc-100: #f8eff0;
+  --color-zinc-200: #efe3e5;
+  --color-zinc-300: #e0d0d4;
+  --color-zinc-400: #a69eb5;
+  --color-zinc-500: #7b7494;
+  --color-zinc-600: #5d5680;
+  --color-zinc-700: #47416d;
+  --color-zinc-800: #36305f;
+  --color-zinc-900: #2b2559;
+  --color-zinc-950: #1c1838;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-zinc-800 antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .input {
+    @apply w-full rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm text-zinc-900 shadow-xs outline-none transition
+      placeholder:text-zinc-400 focus:border-brand-400 focus:ring-2 focus:ring-brand-500/15 disabled:bg-zinc-100;
+  }
+  .input-error {
+    @apply border-rose-400 focus:border-rose-500 focus:ring-rose-500/15;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-zinc-700;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2 text-sm font-semibold transition
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/30 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-brand-600 text-white shadow-sm shadow-brand-600/20 hover:bg-brand-700;
+  }
+  .btn-accent {
+    @apply bg-zinc-900 text-white hover:bg-zinc-800;
+  }
+  .btn-secondary {
+    @apply border border-zinc-300 bg-white text-zinc-800 hover:border-brand-300 hover:bg-brand-50;
+  }
+  .btn-danger {
+    @apply bg-rose-600 text-white hover:bg-rose-700;
+  }
+  .btn-ghost {
+    @apply text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900;
+  }
+  .card {
+    @apply rounded-lg border border-zinc-200 bg-white;
+  }
+  .panel-title {
+    @apply border-b border-zinc-200 px-5 py-3.5 text-sm font-semibold text-zinc-900;
+  }
+}
